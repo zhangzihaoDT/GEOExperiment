@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+seaborn
+matplotlib
+sentence-transformers
+hdbscan
+umap-learn
+openai
+python-dotenv

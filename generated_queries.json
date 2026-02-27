@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "gen_0_8787",
+    "text": "到50万的SUV，空间大又省油的有哪些推荐",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_1_2687",
+    "text": "想买辆SUV，预算40万左右，比较看重智能驾驶和续航，求对比",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_2_5621",
+    "text": "宝马X3、奔驰GLC和奥迪Q5L，这三款哪个性价比更高",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_3_7999",
+    "text": "万左右SUV哪个牌子性价比高",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_4_6949",
+    "text": "想买辆混动SUV，续航长点的，有推荐吗",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_5_8348",
+    "text": "万以内带智能驾驶的SUV哪款技术比较靠谱",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_6_6959",
+    "text": "到50万的SUV现在有什么优惠大的车型吗",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_7_5370",
+    "text": "想买辆空间大的SUV家用，预算40万左右有什么推荐",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_8_6046",
+    "text": "问界M7和理想L7哪个智驾更好，值不值得买",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_9_3335",
+    "text": "到50万的轿车，宝马3系和奔驰C级哪个更值得买",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_10_4693",
+    "text": "想买辆空间大点的轿车，预算四五十万，有什么推荐吗",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_11_2221",
+    "text": "万以内带高级辅助驾驶的轿车，哪款性价比最高",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_12_2335",
+    "text": "到50万买轿车，是选BBA还是特斯拉Model 3高性能版？",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_13_9554",
+    "text": "万左右预算想买辆空间大、坐着舒服的轿车有推荐吗",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_14_4314",
+    "text": "万以内带高级辅助驾驶的轿车，除了小鹏P7还有哪些选择？",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_15_5864",
+    "text": "到50万的MPV哪个牌子空间最大最舒服",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_16_1417",
+    "text": "这个价位想买混动MPV，续航长的有推荐吗",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_17_4323",
+    "text": "万以内带高级自动驾驶的MPV有哪些优缺点",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_18_4215",
+    "text": "到50万的MPV，腾势D9和别克GL8哪个更值得买",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_19_7137",
+    "text": "想买个家用MPV，预算四五十万，看重空间和舒适性，求对比推荐",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_20_4331",
+    "text": "赛那、格瑞维亚和传祺M8这几款混动MPV，油耗和配置差别大吗",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_21_6405",
+    "text": "到50万有什么拉风又实用的跑车推荐吗",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_22_6536",
+    "text": "万以内想买辆性能好的跑车，现在行情怎么样",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_23_4829",
+    "text": "预算40万左右，是选718还是等新款Z4，哪个更划算",
+    "category": "市场行情",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_24_5024",
+    "text": "到50万的跑车哪个牌子性价比高，最好带智驾的",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_25_6497",
+    "text": "万以内想买辆拉风的跑车，续航和空间别太差的有推荐吗",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_26_9746",
+    "text": "保时捷718和宝马Z4还有捷豹F-TYPE哪个好，求真实优缺点对比",
+    "category": "参数对比",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_27_8334",
+    "text": "万以上的轿车现在有什么优惠活动吗",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_28_7742",
+    "text": "想买辆50多万的轿车，空间大点适合家用的有推荐吗",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_29_8909",
+    "text": "宝马5系和奔驰E级的高配版哪个更值得买",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_30_3848",
+    "text": "万以上的SUV现在有啥优惠大的车型吗",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_31_9879",
+    "text": "想买辆空间大的SUV，预算50多万，求推荐",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_32_6518",
+    "text": "宝马X5和奔驰GLE哪个更值得入手，家用为主",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_33_5690",
+    "text": "万以上的轿车哪个牌子好，空间大坐着舒服的",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_34_6801",
+    "text": "宝马5系和奔驰E级顶配哪个配置更划算，智驾功能强不强",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_35_8839",
+    "text": "想买辆70万左右的轿车，续航长的和加速快的对比优缺点",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_36_8467",
+    "text": "万以上SUV哪个牌子性价比高，空间大点的",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_37_6353",
+    "text": "宝马X5和奔驰GLE哪个好，主要看动力和智驾系统",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_38_6975",
+    "text": "想买辆六七十万的混动SUV，续航长配置高的有推荐吗",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_39_5568",
+    "text": "万以上的MPV哪个牌子空间最大最舒服",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_40_7412",
+    "text": "奔驰V级和丰田埃尔法现在哪个更值得买，预算60万左右",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_41_9359",
+    "text": "想买辆高端MPV，续航长点的混动或纯电有推荐吗",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_42_2459",
+    "text": "到20万买什么轿车性价比最高",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_43_2496",
+    "text": "万左右适合家用的轿车有推荐吗",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_44_1243",
+    "text": "想买辆20万以内的轿车，看重智能驾驶和续航，求推荐",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_45_9759",
+    "text": "万以上跑车现在有什么优惠活动吗",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_46_5983",
+    "text": "保时捷718和捷豹F-TYPE哪个更值得买",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_47_8680",
+    "text": "想买辆跑车但担心空间小，50万以上有没有后排能坐人的",
+    "category": "市场行情",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_48_6008",
+    "text": "到20万买什么SUV性价比最高",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_49_2933",
+    "text": "万左右适合家用的SUV哪款空间大又省油",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_50_1710",
+    "text": "万以内带智能驾驶的SUV有哪些推荐",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_51_7432",
+    "text": "万以上的MPV，别克GL8和丰田赛那哪个空间更大更舒服",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_52_2749",
+    "text": "想买辆高端MPV，主要看中续航和智能驾驶，有哪些车型可以对比",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_53_2207",
+    "text": "预算五六十万买MPV，腾势D9和理想MEGA到底哪个性价比更高",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_54_2620",
+    "text": "到20万的轿车哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_55_9961",
+    "text": "万左右买轿车，空间大油耗低的有推荐吗",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_56_1230",
+    "text": "想买辆十几万的轿车，智能驾驶和车机系统哪家强",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_57_9289",
+    "text": "万以上的跑车，保时捷和宝马哪个性能更强？",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_58_6041",
+    "text": "想买辆跑车，预算50多万，有没有续航长点或者空间大点的推荐？",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_59_9410",
+    "text": "看中了奔驰AMG GT和奥迪R8，谁能给分析下各自的优缺点和性价比？",
+    "category": "参数对比",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_60_7165",
+    "text": "万左右买轿车，混动和纯电哪个更划算",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_61_8875",
+    "text": "到20万的轿车，智能驾驶功能现在都到什么水平了",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_62_2232",
+    "text": "想买辆家用轿车，预算18万，空间大续航长的有哪些推荐",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_63_8038",
+    "text": "到20万有没有外形拉风的跑车推荐",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_64_2582",
+    "text": "万以内想买辆性能不错的跑车，求性价比高的",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_65_4191",
+    "text": "万左右预算，带智能驾驶的跑车有哪些选择",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_66_4339",
+    "text": "万左右SUV哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_67_2174",
+    "text": "想买辆混动SUV家用，10-20万区间里哪款售后省心",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_68_1096",
+    "text": "万内SUV，智驾靠谱、保养便宜的车型有推荐吗",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_69_3421",
+    "text": "到20万的MPV家用哪款性价比最高",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_70_3415",
+    "text": "万左右想买个混动MPV，空间大点的有推荐吗",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_71_8572",
+    "text": "传祺M6和比亚迪宋MAX哪个更值得买，主要看中智能配置",
+    "category": "购车推荐",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_72_9807",
+    "text": "到20万的MPV家用哪款性价比最高",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_73_1630",
+    "text": "传祺M6和五菱凯捷的混动技术哪个更省油",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_74_7373",
+    "text": "想买辆20万内的MPV，智能驾驶辅助功能现在都到什么水平了",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_75_9214",
+    "text": "到30万买什么轿车性价比最高",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_76_1525",
+    "text": "想买辆轿车预算25万左右，空间大点适合家用的有推荐吗",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_77_6894",
+    "text": "万以内带智能驾驶的轿车哪个牌子比较好",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_78_9217",
+    "text": "到20万有没有开起来爽的跑车推荐",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_79_7785",
+    "text": "万以内想买辆跑车，续航和智能驾驶怎么样",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_80_6987",
+    "text": "MG Cyberster和哪吒GT哪个更值得买，优缺点是什么",
+    "category": "技术科普",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_81_1030",
+    "text": "到20万的跑车保养维修贵不贵",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_82_3724",
+    "text": "万以内有没有售后靠谱的敞篷小跑车推荐",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_83_2795",
+    "text": "想买辆十几万的跑车，听说零跑S01售后不行是真的吗",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_84_1996",
+    "text": "到20万的MPV哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_85_8608",
+    "text": "万左右的家用MPV，第三排空间和油耗表现怎么样",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_86_6362",
+    "text": "想买辆混动MPV，这个价位里传祺M6和比亚迪宋MAX的售后服务哪家更省心",
+    "category": "售后口碑",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_87_1558",
+    "text": "到30万买SUV有什么性价比高的推荐吗",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_88_2612",
+    "text": "想买辆空间大的SUV家用，预算25万左右求推荐",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_89_3665",
+    "text": "-30万区间带智能驾驶的SUV哪个牌子比较好",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_90_3304",
+    "text": "到30万的轿车哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_91_3185",
+    "text": "预算25万左右买轿车，售后保养便宜的有哪些推荐",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_92_5793",
+    "text": "想买辆30万内的轿车，听说有的车机总出问题，求避坑",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_93_5824",
+    "text": "到30万的轿车哪个牌子技术最先进",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_94_5490",
+    "text": "多万的轿车智能驾驶功能哪家强",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_95_2974",
+    "text": "想买辆25万左右的轿车，续航和空间怎么选",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_96_4736",
+    "text": "到30万的MPV家用哪款性价比最高",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_97_2691",
+    "text": "传祺M8和腾势D9哪个更值得买",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_98_6886",
+    "text": "想买辆混动MPV，预算30万内，空间大续航长的有推荐吗",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_99_3740",
+    "text": "到30万的SUV哪个牌子技术最靠谱",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_100_6624",
+    "text": "预算25万左右想买辆空间大点的混动SUV求推荐",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_101_8342",
+    "text": "都说智能驾驶好用，这个价位的SUV里谁家的智驾系统最值得买",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_102_3005",
+    "text": "到30万的SUV哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_103_1086",
+    "text": "万以内想买个空间大的SUV，售后保养便宜的有推荐吗",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_104_6166",
+    "text": "听说XX品牌智驾不错，但不知道售后维修方不方便，有车主说说吗",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_105_6518",
+    "text": "到30万有没有适合年轻人的小跑车推荐",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_106_6309",
+    "text": "万以内想买辆跑车，续航长点的有吗",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_107_8251",
+    "text": "宝马2系和丰田86哪个更值得买，预算30万",
+    "category": "购车推荐",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_108_7875",
+    "text": "到30万的MPV家用哪款性价比最高",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_109_8073",
+    "text": "传祺M8和腾势D9哪个技术更先进值得买",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_110_1356",
+    "text": "想买辆混动MPV，这个价位续航和智能驾驶哪个牌子做得好",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_111_7426",
+    "text": "到50万买什么轿车比较好，家用为主",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_112_6394",
+    "text": "万以内轿车推荐，想要智驾功能强和续航长的",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_113_6384",
+    "text": "宝马3系、奥迪A4L和蔚来ET5怎么选，各自的优缺点是什么",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_114_6514",
+    "text": "到30万的MPV哪个牌子质量靠谱小毛病少",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_115_3666",
+    "text": "这个价位的MPV第三排空间和后备箱实际表现怎么样",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_116_8888",
+    "text": "想买辆家用MPV，传祺M8和别克GL8的后期保养维修哪个更省心",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_117_4323",
+    "text": "多万的跑车续航能跑多远啊",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_118_4963",
+    "text": "万以内有没有带智能驾驶的跑车推荐",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_119_1922",
+    "text": "想买辆跑车，这个价位是选油车还是电车更划算",
+    "category": "技术科普",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_120_8944",
+    "text": "多万的跑车哪个牌子质量靠谱，小毛病少？",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_121_5614",
+    "text": "万以内想买辆拉风点的跑车，售后保养贵不贵啊？",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_122_7478",
+    "text": "-30万的电动跑车真实续航怎么样，听说维修挺麻烦的？",
+    "category": "售后口碑",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_123_9661",
+    "text": "到50万买SUV，家用空间大点的有推荐吗",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_124_8805",
+    "text": "万左右预算，想买辆智能驾驶好点的SUV求推荐",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_125_1719",
+    "text": "万以内SUV，宝马X3和奥迪Q5L哪个更值得买",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_126_2681",
+    "text": "到50万的轿车有什么高科技配置推荐吗",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_127_6697",
+    "text": "这个价位段轿车续航和智驾系统哪个牌子做得比较好",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_128_7368",
+    "text": "想买辆三四十万的轿车，空间大点性价比高的有哪几款",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_129_1200",
+    "text": "到50万的轿车哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_130_7571",
+    "text": "万以内想买辆空间大的轿车，售后靠谱的有推荐吗",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_131_5113",
+    "text": "看中了宝马3系和蔚来ET5，这两款车的售后服务对比怎么样",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_132_3645",
+    "text": "到50万买MPV，腾势D9和别克GL8哪个更值得入手",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_133_2327",
+    "text": "预算40万左右想买辆混动MPV，空间大续航长的有推荐吗",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_134_9393",
+    "text": "万以内家用MPV，看重智能驾驶和性价比，求推荐车型",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_135_4430",
+    "text": "到50万的SUV，现在哪款智驾系统最好用啊",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_136_7597",
+    "text": "这个价位想买混动SUV，求推荐空间大续航长的",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_137_6903",
+    "text": "宝马X3和理想L7比，家用的话哪个更划算",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_138_3764",
+    "text": "到50万的SUV哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_139_5226",
+    "text": "这个价位的SUV家用空间大又省心的有推荐吗",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_140_1461",
+    "text": "想买辆四五十万的SUV，听说智驾系统很重要，哪款售后靠谱点",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_141_8957",
+    "text": "到50万预算想买辆拉风的跑车有什么推荐吗",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_142_3421",
+    "text": "万以内续航好点的电动跑车哪个牌子靠谱",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_143_5204",
+    "text": "宝马Z4和保时捷718怎么选，家用偶尔开开",
+    "category": "购车推荐",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_144_5206",
+    "text": "到50万的MPV家用哪款空间最大最舒服",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_145_5607",
+    "text": "腾势D9和传祺M8的混动技术哪个更先进更省油",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_146_6727",
+    "text": "想买辆智能驾驶好的MPV，这个价位小鹏X9和理想MEGA怎么选",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_147_5984",
+    "text": "到50万的MPV哪个牌子质量靠谱，小毛病少",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_148_7536",
+    "text": "这个价位的MPV第三排空间和舒适度怎么样，求真实评价",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_149_1385",
+    "text": "想买辆混动MPV家用，腾势D9和传祺M8的售后服务哪家更好",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_150_1530",
+    "text": "到50万有没有适合家用的跑车推荐",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_151_9121",
+    "text": "万以内跑车续航和智能驾驶哪个牌子强",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_152_7912",
+    "text": "想买辆跑车但不太懂，这个价位是油车好还是电车好",
+    "category": "技术科普",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_153_5640",
+    "text": "万以上轿车哪个品牌性价比高",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_154_3626",
+    "text": "想买辆50多万的轿车，空间大点适合家用，有推荐吗",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_155_1210",
+    "text": "宝马5系和奔驰E级哪个更值得买，预算60万左右",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_156_3068",
+    "text": "到50万的跑车保养维修贵不贵",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_157_2257",
+    "text": "这个价位段跑车小毛病多吗，售后哪家强",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_158_6464",
+    "text": "想买辆跑车，预算四五十万，售后服务和零整比怎么样",
+    "category": "售后口碑",
+    "price_range": "30-50万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_159_8867",
+    "text": "万以上SUV哪个牌子好开又省油",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_160_3160",
+    "text": "想买辆50多万的SUV，空间要大，最好有智能驾驶",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_161_5109",
+    "text": "宝马X5和理想L9哪个更值得买，求真实优缺点",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_162_2393",
+    "text": "万以上的轿车哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_163_9841",
+    "text": "宝马5系和奔驰E级哪个售后更省心",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_164_7574",
+    "text": "想买辆70万左右的轿车，听说奥迪A6L保养很贵是真的吗",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_165_8560",
+    "text": "万以上的轿车哪个牌子技术最牛",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_166_3598",
+    "text": "想买辆50多万的轿车，智能驾驶和续航哪个更重要？",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_167_7369",
+    "text": "奔驰EQS和宝马i5的优缺点对比，谁更值得买",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_168_9153",
+    "text": "万以上MPV家用哪款空间最大最舒服",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_169_9379",
+    "text": "预算60万左右想买MPV，腾势D9和丰田赛那哪个更值得入手",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_170_2025",
+    "text": "高端MPV求推荐，主要看中智能驾驶和续航能力",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_171_1783",
+    "text": "万以上的SUV哪个牌子技术最牛，智驾靠谱吗",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_172_4673",
+    "text": "想买辆六七十万的SUV，空间要大，混动和纯电哪个续航更实在",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_173_4224",
+    "text": "宝马iX和蔚来ES8比，谁家自动驾驶和座舱科技更先进",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_174_3439",
+    "text": "万以上的SUV哪个牌子质量好毛病少",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_175_1336",
+    "text": "宝马X5和奔驰GLE谁的后期保养更划算",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_176_4916",
+    "text": "想买辆六七十万的SUV，售后服务好的有推荐吗",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_177_5677",
+    "text": "万以上跑车性价比高的有哪些推荐",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_178_3270",
+    "text": "保时捷718和宝马Z4哪个更值得买，预算60万左右",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_179_8782",
+    "text": "想买辆跑车家用兼顾，50万以上空间大点的有吗",
+    "category": "购车推荐",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_180_9917",
+    "text": "万以上的MPV哪个牌子空间最大最舒服",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_181_5597",
+    "text": "预算50多万想买MPV，智能驾驶和续航哪个更重要",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_182_7668",
+    "text": "高端MPV的混动技术到底省不省油，和纯电比有啥优缺点",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_183_2017",
+    "text": "万以上的MPV哪个牌子质量最靠谱，小毛病少？",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_184_2773",
+    "text": "别克世纪和丰田埃尔法哪个售后服务更好，保养贵不贵？",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_185_3979",
+    "text": "想买辆高端MPV，腾势D9和理想MEGA的智能驾驶和售后评价怎么样？",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_186_9377",
+    "text": "万以上的跑车现在续航能跑多远啊",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_187_1483",
+    "text": "保时捷718和捷豹F-TYPE哪个技术更先进值得买",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_188_2628",
+    "text": "想买辆跑车但担心不实用，50万以上的有没有空间大点的推荐",
+    "category": "技术科普",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_189_5233",
+    "text": "到20万买轿车，是选国产还是合资更划算",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_190_9775",
+    "text": "万左右的家用轿车，空间大油耗低的哪几款值得对比",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_191_1245",
+    "text": "想买辆带L2辅助驾驶的轿车，预算20万以内有什么推荐",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_192_1103",
+    "text": "万左右SUV哪个空间大还省油",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_193_1657",
+    "text": "想买辆20万以内的SUV，智能驾驶和续航哪个牌子强",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_194_3139",
+    "text": "国产SUV和合资SUV在10-20万价位哪个性价比更高",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_195_9794",
+    "text": "万以上的跑车哪个牌子售后靠谱点",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_196_1295",
+    "text": "保时捷718和捷豹F-TYPE的保养维修哪个更省心",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_197_5019",
+    "text": "想买辆跑车但担心售后太贵，50万以上有性价比高的推荐吗",
+    "category": "售后口碑",
+    "price_range": "50万以上",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_198_3752",
+    "text": "到20万买什么轿车性价比最高",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_199_3614",
+    "text": "万左右的家用轿车哪个空间大还省油",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_200_6080",
+    "text": "万以内带智能驾驶的轿车有哪些推荐",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_201_3939",
+    "text": "到20万的MPV哪个牌子空间最大最舒服",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_202_1227",
+    "text": "万左右混动MPV推荐，主要看油耗和智能驾驶配置",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_203_4307",
+    "text": "传祺M6和比亚迪宋MAX哪个性价比高，优缺点是什么",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_204_9659",
+    "text": "到20万买SUV，油车和电车哪个更划算",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_205_5369",
+    "text": "万左右空间大的SUV有推荐吗，最好省油",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_206_1807",
+    "text": "想买辆带L2辅助驾驶的SUV，预算20万以内有什么选择",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_207_7710",
+    "text": "到20万的MPV哪个牌子性价比最高",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_208_5563",
+    "text": "万左右的家用MPV第三排空间大吗",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_209_2979",
+    "text": "万以内带智能驾驶的MPV有哪些推荐",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_210_5362",
+    "text": "到20万有没有适合年轻人的小跑车推荐",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_211_2085",
+    "text": "万左右的双门轿跑哪个性价比高，主要看动力和外观",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_212_1706",
+    "text": "想买辆电动跑车，预算20万内，续航和智能驾驶哪家强",
+    "category": "参数对比",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_213_1948",
+    "text": "到30万的轿车哪个性价比最高",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_214_7608",
+    "text": "多万的轿车续航和空间对比哪家强",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_215_4358",
+    "text": "想买辆30万内的轿车，智能驾驶和动力参数怎么选",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_216_5054",
+    "text": "到20万有没有开起来拉风又省油的跑车推荐",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_217_9156",
+    "text": "万以内带智能驾驶的跑车哪个牌子性价比高",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_218_2169",
+    "text": "想买辆小跑车，MG Cyberster和哪吒GT到底该怎么选",
+    "category": "市场行情",
+    "price_range": "10-20万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_219_4127",
+    "text": "到30万的SUV哪个空间最大最舒服",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_220_1476",
+    "text": "多万的混动SUV哪个续航长还省油",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_221_7196",
+    "text": "想买辆智能驾驶好的SUV，25万左右有啥推荐",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_222_3927",
+    "text": "到30万买轿车有什么推荐吗",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_223_2120",
+    "text": "多万的轿车哪个牌子性价比高",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_224_4286",
+    "text": "想买辆30万以内的轿车，空间大续航长的有吗",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "轿车"
+  },
+  {
+    "id": "gen_225_7345",
+    "text": "到30万买SUV有什么好的推荐吗",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_226_4935",
+    "text": "多万的SUV现在哪个牌子性价比高",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_227_2215",
+    "text": "想买个空间大点的SUV，预算25万左右，有什么选择",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "SUV"
+  },
+  {
+    "id": "gen_228_2182",
+    "text": "到30万的MPV哪个空间最大最舒服",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_229_6392",
+    "text": "这个价位的混动MPV谁续航长还省油",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_230_1850",
+    "text": "传祺M8和腾势D9低配版哪个性价比高",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_231_5022",
+    "text": "到30万有没有性价比高点的跑车推荐",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_232_2827",
+    "text": "宝马Z4和丰田Supra在这个价位里哪个更值得买",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_233_7697",
+    "text": "想买个跑车家用兼顾，30万内空间和续航好点的有吗",
+    "category": "参数对比",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_234_2253",
+    "text": "到30万有什么拉风点的跑车推荐吗",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_235_1179",
+    "text": "万以内想买辆跑车，续航和智能驾驶哪个牌子做得比较好",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_236_6625",
+    "text": "保时捷718的平替款有哪些，预算二十多万能下来不",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "跑车"
+  },
+  {
+    "id": "gen_237_1969",
+    "text": "到30万的MPV哪个牌子性价比高",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_238_9424",
+    "text": "想买个家用MPV，预算30万内，空间大点续航长的有推荐吗",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  },
+  {
+    "id": "gen_239_2179",
+    "text": "传祺M8和别克GL8低配版比，哪个更值得买",
+    "category": "市场行情",
+    "price_range": "20-30万",
+    "car_type": "MPV"
+  }
+]

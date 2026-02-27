@@ -1,0 +1,15 @@
+# 基础依赖
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0  # 用于可视化
+seaborn>=0.12.0    # 增强可视化
+
+# LLM 调用相关
+openai>=1.0.0
+anthropic>=0.3.0
+python-dotenv>=1.0.0
+duckduckgo-search>=5.0.0  # 用于模拟联网搜索
+
+# 进度条
+tqdm>=4.65.0
